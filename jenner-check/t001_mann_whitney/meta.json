@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_mann_whitney",
+  "source_file": "Mann-Whitney U Test for Objective 1.sas",
+  "source_blob_sha": "34b31e31730a2b8d248643858fa2575d655054b0",
+  "source_commit": "dda9622b461cb3a72743944be1ff88bd2673208e",
+  "notes": "Wilcoxon rank-sum (Mann-Whitney) test of Total_Revenue, Asia vs Europe. Data: first 100 rows of SalesRecords.xlsx inlined as datalines; LIBNAME/PROC IMPORT replaced by that data step."
+}

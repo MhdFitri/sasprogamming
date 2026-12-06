@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_kruskal_wallis",
+  "source_file": "Kruskal Wallis Test for Objective 2.sas",
+  "source_blob_sha": "3fc312381972a3de8a0a1dfe40653e4c4fc597d6",
+  "source_commit": "dda9622b461cb3a72743944be1ff88bd2673208e",
+  "notes": "Kruskal-Wallis test of Units_Sold across Item_Type. Data: first 100 rows of SalesRecords.xlsx inlined as datalines; LIBNAME/PROC IMPORT replaced by that data step."
+}

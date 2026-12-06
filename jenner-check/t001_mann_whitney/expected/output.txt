@@ -1,0 +1,105 @@
+                                                   The Jenner System                14:09 Sunday, December 6, 2026     1
+
+                                                The UNIVARIATE Procedure
+                                                Variable:  Total_Revenue
+
+                                                        Moments
+
+                            N                          38    Sum Weights                 38
+                            Mean               1471219.82    Sum Observations    55906353.1
+                            Std Deviation      1541987.73    Variance            2.37773E12
+                            Skewness           1.41825451    Kurtosis             1.5394861
+                            Uncorrected SS     1.70226E14    Corrected SS        8.79759E13
+                            Coeff Variation    104.810152    Std Error Mean      250143.441
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean      1471220     Std Deviation            1541988
+                                 Median     951266     Variance               2.3777E12
+                                 Mode           .      Range                    6186986
+                                                       Interquartile Range      1701315
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  5.881505    Pr > |t|    <.0001
+                                    Sign           M        19    Pr >= |M|   <.0001
+                                    Signed Rank    S     370.5    Pr >= |S|   <.0001
+
+
+                                                  Tests for Normality
+ 
+                              Test                  --Statistic---    ------p Value------
+
+                              Shapiro-Wilk          W     0.835265    Pr < W       <.0001
+                              Kolmogorov-Smirnov    D     0.180626    Pr > D      <0.0100
+                              Cramer-von Mises      W-Sq  0.362554    Pr > W-Sq   <0.0050
+                              Anderson-Darling      A-Sq  2.096302    Pr > A-Sq   <0.0050
+
+                                                Quantiles (Definition 5)
+
+                                                Level        Quantile
+                                                ----------  ---------
+                                                100% Max    6209287.3
+                                                99%         6209287.3
+                                                95%         5106137.6
+                                                90%         3753133.4
+                                                75% Q3      2026157.4
+                                                50% Median   951265.8
+                                                25% Q1       324842.7
+                                                10%           56279.2
+                                                5%            37058.8
+                                                1%            22301.5
+                                                0% Min        22301.5
+
+                                                  Extreme Observations         
+
+                                               Lowest             Highest
+                                            Value       Obs     Value       Obs
+                                         --------  --------  --------  --------
+                                          22301.5        20   3658490        19
+                                          37058.8        34   3753133        16
+                                          50656.6        35   4184675        13
+                                          56279.2        10   5106138        28
+                                          68407.6         6   6209287        22
+
+
+                                                  Mann-Whitney U Test               14:09 Sunday, December 6, 2026     2
+
+                                                 The NPAR1WAY Procedure
+                                 Wilcoxon Scores (Rank Sums) for Variable Total_Revenue              
+                                             Classified by Variable Region                           
+
+                   Region           N  Sum of Scores  Expected Under H0  Std Dev Under H0  Mean Score
+                   --------  --------  -------------  -----------------  ----------------  ----------
+                   Asia            12       184.0000           234.0000           31.8434     15.3333
+                   Europe          26       557.0000           507.0000           31.8434     21.4231
+
+                                                Wilcoxon Two-Sample Test          
+
+                                      Statistic                              Value
+                                      ----------------------------------  --------
+                                      Statistic (S)                       184.0000
+                                      Z                                    -1.5545
+                                      One-Sided Pr < Z                      0.0600
+                                      Two-Sided Pr > |Z|                    0.1201
+                                      t Approximation One-Sided Pr < Z      0.0643
+                                      t Approximation Two-Sided Pr > |Z|    0.1286
+                                      Exact One-Sided Pr <= S               0.0606
+                                      Exact Two-Sided Pr >= |S - Mean|      0.1212
+
+                                       Z includes a continuity correction of 0.5.
+
+                                                  Kruskal-Wallis Test   
+
+                                               Statistic           Value
+                                               ---------------  --------
+                                               Chi-Square         2.4655
+                                               DF                      1
+                                               Pr > Chi-Square    0.1164
+

@@ -1,0 +1,100 @@
+                                                   The Jenner System                14:09 Sunday, December 6, 2026     1
+
+                                                The UNIVARIATE Procedure
+                                                 Variable:  Units_Sold
+
+                                                        Moments
+
+                            N                         100    Sum Weights                100
+                            Mean                  5254.74    Sum Observations        525474
+                            Std Deviation      3067.06507    Variance            9406888.11
+                            Skewness           -0.0373958    Kurtosis            -1.3711204
+                            Uncorrected SS     3692511170    Corrected SS         931281923
+                            Coeff Variation    58.3675894    Std Error Mean      306.706507
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     5254.740     Std Deviation               3067
+                                 Median   5291.000     Variance                 9406888
+                                 Mode           .      Range                       9812
+                                                       Interquartile Range         5540
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t   17.1328    Pr > |t|    <.0001
+                                    Sign           M        50    Pr >= |M|   <.0001
+                                    Signed Rank    S      2525    Pr >= |S|   <.0001
+
+
+                                                  Tests for Normality
+ 
+                              Test                  --Statistic---    ------p Value------
+
+                              Shapiro-Wilk          W     0.932322    Pr < W       <.0001
+                              Kolmogorov-Smirnov    D     0.112875    Pr > D      <0.0100
+                              Cramer-von Mises      W-Sq  0.328574    Pr > W-Sq   <0.0050
+                              Anderson-Darling      A-Sq  2.063493    Pr > A-Sq   <0.0050
+
+                                                Quantiles (Definition 5)
+
+                                                Level       Quantile
+                                                ----------  --------
+                                                100% Max      9915.0
+                                                99%           9914.0
+                                                95%           9740.0
+                                                90%           9387.5
+                                                75% Q3        8101.5
+                                                50% Median    5291.0
+                                                25% Q1        2561.0
+                                                10%           1224.0
+                                                5%             438.5
+                                                1%             110.0
+                                                0% Min         103.0
+
+                                                  Extreme Observations         
+
+                                               Lowest             Highest
+                                            Value       Obs     Value       Obs
+                                         --------  --------  --------  --------
+                                              103        43      9759        26
+                                              117        98      9794        73
+                                              293        33      9845         5
+                                              332        88      9913        42
+                                              407        21      9915        37
+
+
+                                                  Kruskal-Wallis Test               14:09 Sunday, December 6, 2026     2
+
+                                                 The NPAR1WAY Procedure
+                                  Wilcoxon Scores (Rank Sums) for Variable Units_Sold                   
+                                           Classified by Variable Item_Type                             
+
+               Item_Type               N  Sum of Scores  Expected Under H0  Std Dev Under H0  Mean Score
+               ---------------  --------  -------------  -----------------  ----------------  ----------
+               Cosmetics               4       273.0000           202.0000           56.8507     68.2500
+               Vegetables              9       432.0000           454.5000           83.0256     48.0000
+               Baby Food               6       316.0000           303.0000           68.8985     52.6667
+               Cereal                  9       447.0000           454.5000           83.0256     49.6667
+               Fruits                  8       419.0000           404.0000           78.7062     52.3750
+               Clothes                11       505.0000           555.5000           90.7740     45.9091
+               Snacks                  8       210.0000           404.0000           78.7062     26.2500
+               Household               5       255.0000           252.5000           63.2291     51.0000
+               Office Supplies        15       756.0000           757.5000          103.5917     50.4000
+               Beverages              12       682.0000           606.0000           94.2762     56.8333
+               Personal Care           7       422.0000           353.5000           74.0220     60.2857
+               Meat                    6       333.0000           303.0000           68.8985     55.5000
+
+                                                  Kruskal-Wallis Test   
+
+                                               Statistic           Value
+                                               ---------------  --------
+                                               Chi-Square         9.0516
+                                               DF                     11
+                                               Pr > Chi-Square    0.6171
+

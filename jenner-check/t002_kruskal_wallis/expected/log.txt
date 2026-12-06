@@ -1,0 +1,64 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2
+3          /* Stand-in for the LIBNAME and PROC IMPORT of SalesRecords.xlsx:
+4             the first 100 rows of that workbook, keeping the columns the analysis reads. */
+5          libname Project ".";
+NOTE: Library PROJECT assigned path=..
+6
+7          data project.all;
+8          infile datalines dsd dlm='|' truncover;
+9          length Region $40 Item_Type $20;
+10         input Region Item_Type Units_Sold Total_Revenue Total_Profit;
+11         datalines;
+112        ;
+113        run;
+NOTE: DATA PROJECT.ALL
+
+NOTE: Processing inline DATALINES (100 lines)
+
+NOTE: The data set PROJECT.ALL has 100 observations and 5 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+114
+115        data project.sales;
+116        set project.all (obs=500);
+117        keep Region Item_Type Units_Sold Total_Revenue Total_Profit;
+118        run;
+NOTE: DATA PROJECT.SALES
+
+
+NOTE: There were 100 observations read from the data set PROJECT.ALL.
+NOTE: The data set PROJECT.SALES has 100 observations and 5 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+119
+120        data project.items;
+121        set project.sales;
+122        keep item_type units_sold;
+123        run;
+NOTE: DATA PROJECT.ITEMS
+
+
+NOTE: There were 100 observations read from the data set PROJECT.SALES.
+NOTE: The data set PROJECT.ITEMS has 100 observations and 2 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+124
+125        proc univariate data=project.items normal;
+126        var units_sold;
+127        probplot / normal (mu=est sigma=est);
+128        run;
+NOTE: PROC UNIVARIATE
+NOTE: ODS plot written: ./ods_output/univariate_probplot_units_sold.svg
+129
+130        title 'Kruskal-Wallis Test';
+131        proc npar1way data=project.items wilcoxon;
+132        class item_type;
+133        var units_sold;
+134        run;
+NOTE: PROC NPAR1WAY data=PROJECT.ITEMS
+

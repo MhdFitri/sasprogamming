@@ -1,0 +1,383 @@
+                                                   The Jenner System                14:09 Sunday, December 6, 2026     1
+
+                                                                          Units_      Total_        Total_
+           Obs    Region                               Item_Type           Sold       Revenue       Profit
+
+             1    Middle East and North Africa         Cosmetics           8446     3692591.20    1468506.02
+             2    North America                        Vegetables          3018      464953.08     190526.34
+             3    Middle East and North Africa         Baby Food           1517      387259.76     145419.62
+             4    Asia                                 Cereal              3322      683335.40     294295.98
+             5    Sub-Saharan Africa                   Fruits              9845       91853.85      23726.45
+             6    Europe                               Cereal              9528     1959909.60     844085.52
+             7    Sub-Saharan Africa                   Cereal              2844      585010.80     251949.96
+             8    Europe                               Clothes             7299      797634.72     536038.56
+             9    Central America and the Caribbean    Vegetables          2428      374057.68     153279.64
+            10    Australia and Oceania                Vegetables          4800      739488.00     303024.00
+            11    Sub-Saharan Africa                   Clothes             3012      329151.36     221201.28
+            12    Europe                               Snacks              2694      411050.52     148547.16
+            13    Europe                               Household           1508     1007751.16     249920.84
+            14    Sub-Saharan Africa                   Cosmetics           4146     1812631.20     720865.02
+            15    Asia                                 Fruits              7332       68407.56      17670.12
+            16    Europe                               Clothes             4820      526729.60     353980.80
+            17    Europe                               Office Supplies     2397     1560950.37     302621.25
+            18    North America                        Beverages           2880      136656.00      45100.80
+            19    Sub-Saharan Africa                   Clothes             1117      122065.76      82032.48
+            20    Sub-Saharan Africa                   Household           8989     6007079.03    1489746.97
+            21    Australia and Oceania                Snacks               407       62100.06      22441.98
+            22    Europe                               Clothes             6313      689884.64     463626.72
+            23    Middle East and North Africa         Personal Care       9681      791228.13     242605.86
+            24    Asia                                 Clothes              515       56279.20      37821.60
+            25    Central America and the Caribbean    Cereal               852      175256.40      75478.68
+            26    Central America and the Caribbean    Beverages           9759      463064.55     152825.94
+            27    Sub-Saharan Africa                   Beverages           8334      395448.30     130510.44
+            28    North America                        Fruits              4709       43934.97      11348.69
+            29    Sub-Saharan Africa                   Meat                9043     3815151.27     517259.60
+            30    Sub-Saharan Africa                   Personal Care       8529      697075.17     213736.74
+            31    Middle East and North Africa         Beverages           2391      113452.95      37443.06
+            32    Central America and the Caribbean    Office Supplies     6884     4482929.64     869105.00
+            33    Sub-Saharan Africa                   Fruits               293        2733.69        706.13
+            34    Europe                               Baby Food           7937     2026157.36     760840.82
+            35    Central America and the Caribbean    Beverages           7163      339884.35     112172.58
+            36    Sub-Saharan Africa                   Office Supplies     2352     1531645.92     296940.00
+            37    Sub-Saharan Africa                   Office Supplies     9915     6456747.15    1251768.75
+            38    Central America and the Caribbean    Vegetables          3294      507473.64     207950.22
+            39    Europe                               Baby Food           7963     2032794.64     763333.18
+            40    Europe                               Office Supplies     6426     4184675.46     811282.50
+            41    Sub-Saharan Africa                   Office Supplies     3221     2097547.41     406651.25
+            42    Asia                                 Beverages           9913      470371.85     155237.58
+            43    Middle East and North Africa         Meat                 103       43454.67       5891.60
+            44    Sub-Saharan Africa                   Snacks              4419      674251.02     243663.66
+            45    Sub-Saharan Africa                   Office Supplies     5523     3596632.83     697278.75
+            46    Asia                                 Beverages           3107      147427.15      48655.62
+            47    Europe                               Meat                8896     3753133.44     508851.20
+            48    Europe                               Household           1643     1097967.61     272294.39
+            49    Middle East and North Africa         Personal Care       2135      174493.55      53503.10
+            50    Asia                                 Meat                8189     3454857.21     468410.80
+            51    Australia and Oceania                Vegetables          9654     1487295.24     609457.02
+            52    Sub-Saharan Africa                   Vegetables          3410      525344.60     215273.30
+            53    Europe                               Cosmetics           8368     3658489.60    1454944.16
+            54    Europe                               Beverages            470       22301.50       7360.20
+            55    Sub-Saharan Africa                   Fruits              7690       71747.70      18532.90
+            56    Asia                                 Snacks              5033      767935.14     277519.62
+            57    Asia                                 Office Supplies     9535     6209287.35    1203793.75
+            58    Europe                               Office Supplies     5263     3427318.23     664453.75
+            59    Asia                                 Vegetables          8316     1281162.96     524989.08
+            60    Australia and Oceania                Personal Care       1824      149075.52      45709.44
+            61    Europe                               Office Supplies      949      617998.29     119811.25
+            62    Central America and the Caribbean    Cosmetics           7881     3445573.20    1370269.47
+            63    Europe                               Beverages           6846      324842.70     107208.36
+            64    Sub-Saharan Africa                   Clothes             9097      994120.16     668083.68
+            65    Sub-Saharan Africa                   Personal Care       7921      647383.33     198500.26
+            66    Europe                               Office Supplies     3636     2367799.56     459045.00
+            67    Sub-Saharan Africa                   Cereal              8590     1766963.00     760988.10
+            68    Sub-Saharan Africa                   Office Supplies     2163     1408567.23     273078.75
+            69    Sub-Saharan Africa                   Baby Food           5766     1471944.48     552728.76
+            70    Europe                               Office Supplies     7841     5106137.61     989926.25
+            71    Asia                                 Fruits              8862       82682.46      21357.42
+            72    Europe                               Baby Food           6335     1617198.80     607273.10
+            73    Sub-Saharan Africa                   Beverages           9794      464725.30     153374.04
+            74    Europe                               Vegetables          5808      894780.48     366659.04
+            75    Europe                               Meat                2975     1255122.75     170170.00
+            76    Middle East and North Africa         Personal Care       6925      565980.25     173540.50
+            77    Sub-Saharan Africa                   Meat                5319     2244032.91     304246.80
+            78    Europe                               Office Supplies     2850     1855948.50     359812.50
+            79    Middle East and North Africa         Cereal              6241     1283773.70     552890.19
+            80    North America                        Office Supplies     9247     6021738.87    1167433.75
+            81    Sub-Saharan Africa                   Cereal              7653     1574222.10     677979.27
+            82    Sub-Saharan Africa                   Snacks              4279      652889.82     235944.06
+            83    Asia                                 Fruits              3972       37058.76       9572.52
+            84    Sub-Saharan Africa                   Clothes             8611      941010.08     632391.84
+            85    Sub-Saharan Africa                   Snacks              2109      321791.22     116290.26
+            86    Central America and the Caribbean    Beverages           5408      256609.60      84689.28
+            87    Middle East and North Africa         Cereal              1480      304436.00     131113.20
+            88    Europe                               Snacks               332       50656.56      18306.48
+            89    Europe                               Beverages           3999      189752.55      62624.34
+            90    Europe                               Clothes             1549      169274.72     113758.56
+            91    Asia                                 Baby Food           4079     1041287.12     391012.94
+            92    Central America and the Caribbean    Clothes             9721     1062310.88     713910.24
+            93    Australia and Oceania                Household           8635     5770511.45    1431078.55
+            94    Sub-Saharan Africa                   Personal Care       8014      654984.22     200830.84
+            95    Middle East and North Africa         Cereal              7081     1456561.70     627305.79
+            96    Australia and Oceania                Snacks              2091      319044.78     115297.74
+            97    Sub-Saharan Africa                   Fruits              1331       12418.23       3207.71
+            98    Sub-Saharan Africa                   Clothes              117       12785.76       8592.48
+            99    Sub-Saharan Africa                   Household           5798     3874629.46     960902.54
+           100    Australia and Oceania                Vegetables          2755      424435.30     173923.15
+
+
+                                                Distribution of Regions             14:09 Sunday, December 6, 2026     2
+
+                                                   The FREQ Procedure
+
+Number of Variable Levels
+
+Variable                 Levels
+--------------------------------
+Region                        7
+
+
+                                                                               Cumulative    Cumulative
+                 Region                               Frequency     Percent     Frequency      Percent
+                 --------------------------------------------------------------------------------------
+                 Asia                                       12       12.00            12        12.00
+                 Australia and Oceania                       7        7.00            19        19.00
+                 Central America and the Caribbean           9        9.00            28        28.00
+                 Europe                                     26       26.00            54        54.00
+                 Middle East and North Africa               10       10.00            64        64.00
+                 North America                               4        4.00            68        68.00
+                 Sub-Saharan Africa                         32       32.00           100       100.00
+
+                                               Distribution of Item Types           14:09 Sunday, December 6, 2026     3
+
+                                                   The FREQ Procedure
+
+Number of Variable Levels
+
+Variable                 Levels
+--------------------------------
+Item_Type                    12
+
+
+                                                                      Cumulative    Cumulative
+                          Item_Type          Frequency     Percent     Frequency      Percent
+                          --------------------------------------------------------------------
+                          Baby Food                 6        6.00             6         6.00
+                          Beverages                12       12.00            18        18.00
+                          Cereal                    9        9.00            27        27.00
+                          Clothes                  11       11.00            38        38.00
+                          Cosmetics                 4        4.00            42        42.00
+                          Fruits                    8        8.00            50        50.00
+                          Household                 5        5.00            55        55.00
+                          Meat                      6        6.00            61        61.00
+                          Office Supplies          15       15.00            76        76.00
+                          Personal Care             7        7.00            83        83.00
+                          Snacks                    8        8.00            91        91.00
+                          Vegetables                9        9.00           100       100.00
+
+                                     Distribution of Asia Region and Europe Region                                     4
+                                                                                    14:09 Sunday, December 6, 2026
+
+                                                   The FREQ Procedure
+
+                                                                 Cumulative    Cumulative
+                              Region    Frequency     Percent     Frequency      Percent
+                              -----------------------------------------------------------
+                              Asia            12       31.58            12        31.58
+                              Europe          26       68.42            38       100.00
+
+                                                Total Profit by Regions             14:09 Sunday, December 6, 2026     5
+
+                                                  The MEANS Procedure
+
+                                           Analysis Variable : Total_Profit
+
+                                             N
+Region                                     Obs     N             Mean          Std Dev         Minimum           Maximum
+------------------------------------------------------------------------------------------------------------------------
+Asia                                        12    12   287528.0858333   343424.9606766    9572.5200000   1203793.7500000
+
+Australia and Oceania                        7     7   385847.4114286   502532.8301144   22441.9800000   1431078.5500000
+
+Central America and the Caribbean            9     9   415520.1166667   461557.5193005   75478.6800000   1370269.4700000
+
+Europe                                      26    26   442952.9203846   347642.1376320    7360.2000000   1454944.1600000
+
+Middle East and North Africa                10    10   343821.8940000   447857.3458577    5891.6000000   1468506.0200000
+
+North America                                4     4   353602.3950000   548095.5229396   11348.6900000   1167433.7500000
+
+Sub-Saharan Africa                          32    32   391530.7209375   365872.1968189     706.1300000   1489746.9700000
+------------------------------------------------------------------------------------------------------------------------
+
+
+                                      Total Number of Units Sold by All Item Types                                     6
+                                                                                    14:09 Sunday, December 6, 2026
+
+                                                                  Units_Sol
+                                            Item_Type                     d
+                                            Baby Food                 33597
+                                            Beverages                 70064
+                                            Cereal                    47591
+                                            Clothes                   52171
+                                            Cosmetics                 28841
+                                            Fruits                    44034
+                                            Household                 26573
+                                            Meat                      34525
+                                            Office Supplies           78202
+                                            Personal Care             45029
+                                            Snacks                    21364
+                                            Vegetables                43483
+
+                                         Number of Units Sold by All Item Types                                        7
+                                                                                    14:09 Sunday, December 6, 2026
+
+                                                  The MEANS Procedure
+
+                                            Analysis Variable : Units_Sold
+
+                                     N
+           Item_Type               Obs      N            Mean         Std Dev         Minimum         Maximum
+           --------------------------------------------------------------------------------------------------
+           Baby Food                 6      6         5599.50         2473.76         1517.00         7963.00
+
+           Beverages                12     12         5838.67         3262.79          470.00         9913.00
+
+           Cereal                    9      9         5287.89         3213.53          852.00         9528.00
+
+           Clothes                  11     11         4742.82         3651.37          117.00         9721.00
+
+           Cosmetics                 4      4         7210.25         2058.07         4146.00         8446.00
+
+           Fruits                    8      8         5504.25         3500.78          293.00         9845.00
+
+           Household                 5      5         5314.60         3630.80         1508.00         8989.00
+
+           Meat                      6      6         5754.17         3645.95          103.00         9043.00
+
+           Office Supplies          15     15         5213.47         2975.72          949.00         9915.00
+
+           Personal Care             7      7         6432.71         3152.09         1824.00         9681.00
+
+           Snacks                    8      8         2670.50         1791.63          332.00         5033.00
+
+           Vegetables                9      9         4831.44         2600.84         2428.00         9654.00
+           --------------------------------------------------------------------------------------------------
+
+
+                                   Total profit made by Asia Region and Europe Region                                  8
+                                                                                    14:09 Sunday, December 6, 2026
+                                                   For Each Item Type
+
+                              ------------------------------------------------------------
+                              |                            |           Region            |
+                              |                            |-----------------------------|
+                              |                            |     Asia     |    Europe    |
+                              |                            |--------------+--------------|
+                              |                            | Total_Profit | Total_Profit |
+                              |                            |--------------+--------------|
+                              |                            |     Sum      |     Sum      |
+                              |----------------------------+--------------+--------------|
+                              |Item_Type                   |              |              |
+                              |----------------------------|              |              |
+                              |Baby Food                   |     391012.94|    2131447.10|
+                              |----------------------------+--------------+--------------|
+                              |Beverages                   |     203893.20|     177192.90|
+                              |----------------------------+--------------+--------------|
+                              |Cereal                      |     294295.98|     844085.52|
+                              |----------------------------+--------------+--------------|
+                              |Clothes                     |      37821.60|    1467404.64|
+                              |----------------------------+--------------+--------------|
+                              |Cosmetics                   |             .|    1454944.16|
+                              |----------------------------+--------------+--------------|
+                              |Fruits                      |      48600.06|             .|
+                              |----------------------------+--------------+--------------|
+                              |Household                   |             .|     522215.23|
+                              |----------------------------+--------------+--------------|
+                              |Meat                        |     468410.80|     679021.20|
+                              |----------------------------+--------------+--------------|
+                              |Office Supplies             |    1203793.75|    3706952.50|
+                              |----------------------------+--------------+--------------|
+                              |Snacks                      |     277519.62|     166853.64|
+                              |----------------------------+--------------+--------------|
+                              |Vegetables                  |     524989.08|     366659.04|
+                              ------------------------------------------------------------
+
+
+                                   The Distribution of Total Profit Levels by Regions                                  9
+                                                                                    14:09 Sunday, December 6, 2026
+
+                                                   The FREQ Procedure
+
+                                            Table of Region by Total_Profit
+
+                          Region                            Total_Profit
+
+                          Frequency                        |
+                          Percent                          |
+                          Row Pct                          |
+                          Col Pct                          |Low     |Moderate|High    |  Total
+                          ---------------------------------+--------+--------+--------+
+                          Asia                             |     10 |      1 |      1 |     12
+                                                           |  10.00 |   1.00 |   1.00 |  12.00
+                                                           |  83.33 |   8.33 |   8.33 |
+                                                           |  14.71 |   4.17 |  12.50 |
+                          ---------------------------------+--------+--------+--------+
+                          Australia and Oceania            |      5 |      1 |      1 |      7
+                                                           |   5.00 |   1.00 |   1.00 |   7.00
+                                                           |  71.43 |  14.29 |  14.29 |
+                                                           |   7.35 |   4.17 |  12.50 |
+                          ---------------------------------+--------+--------+--------+
+                          Central America and the Caribbean|      6 |      2 |      1 |      9
+                                                           |   6.00 |   2.00 |   1.00 |   9.00
+                                                           |  66.67 |  22.22 |  11.11 |
+                                                           |   8.82 |   8.33 |  12.50 |
+                          ---------------------------------+--------+--------+--------+
+                          Europe                           |     16 |      9 |      1 |     26
+                                                           |  16.00 |   9.00 |   1.00 |  26.00
+                                                           |  61.54 |  34.62 |   3.85 |
+                                                           |  23.53 |  37.50 |  12.50 |
+                          ---------------------------------+--------+--------+--------+
+                          Middle East and North Africa     |      7 |      2 |      1 |     10
+                                                           |   7.00 |   2.00 |   1.00 |  10.00
+                                                           |  70.00 |  20.00 |  10.00 |
+                                                           |  10.29 |   8.33 |  12.50 |
+                          ---------------------------------+--------+--------+--------+
+                          North America                    |      3 |      0 |      1 |      4
+                                                           |   3.00 |   0.00 |   1.00 |   4.00
+                                                           |  75.00 |   0.00 |  25.00 |
+                                                           |   4.41 |   0.00 |  12.50 |
+                          ---------------------------------+--------+--------+--------+
+                          Sub-Saharan Africa               |     21 |      9 |      2 |     32
+                                                           |  21.00 |   9.00 |   2.00 |  32.00
+                                                           |  65.63 |  28.13 |   6.25 |
+                                                           |  30.88 |  37.50 |  25.00 |
+                          ---------------------------------+--------+--------+--------+
+                          Total                                  68       24        8      100
+                                                              68.00    24.00     8.00   100.00
+
+
+                                   The Distribution of Total Profit Levels by Regions                                 10
+                                                                                    14:09 Sunday, December 6, 2026
+
+                                                                 Total_
+                                              Obs    Region      Revenue
+
+                                                1    Asia       683335.40
+                                                2    Europe    1959909.60
+                                                3    Europe     797634.72
+                                                4    Europe     411050.52
+                                                5    Europe    1007751.16
+                                                6    Asia        68407.56
+                                                7    Europe     526729.60
+                                                8    Europe    1560950.37
+                                                9    Europe     689884.64
+                                               10    Asia        56279.20
+                                               11    Europe    2026157.36
+                                               12    Europe    2032794.64
+                                               13    Europe    4184675.46
+                                               14    Asia       470371.85
+                                               15    Asia       147427.15
+                                               16    Europe    3753133.44
+                                               17    Europe    1097967.61
+                                               18    Asia      3454857.21
+                                               19    Europe    3658489.60
+                                               20    Europe      22301.50
+                                               21    Asia       767935.14
+                                               22    Asia      6209287.35
+                                               23    Europe    3427318.23
+                                               24    Asia      1281162.96
+                                               25    Europe     617998.29
+                                               26    Europe     324842.70
+                                               27    Europe    2367799.56
+                                               28    Europe    5106137.61
+                                               29    Asia        82682.46
+                                               30    Europe    1617198.80
+                                               31    Europe     894780.48
+                                               32    Europe    1255122.75
+                                               33    Europe    1855948.50
+                                               34    Asia        37058.76
+                                               35    Europe      50656.56
+                                               36    Europe     189752.55
+                                               37    Europe     169274.72
+                                               38    Asia      1041287.12
+

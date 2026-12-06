@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-12-06T14:09:52.389546Z",
+  "_captured_run_id": "r_8ba08c8508324ceda891bb124482dad5",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set PROJECT.ALL has 100 observations and 5 variables.",
+    "NOTE: The data set PROJECT.SALES has 100 observations and 5 variables.",
+    "NOTE: The data set PROJECT.ITEMS has 100 observations and 2 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
