@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_descriptive_analysis",
+  "source_file": "Descriptive Analysis.sas",
+  "source_blob_sha": "b9747bb2dbd56bfe8b82770009c9a621804e024a",
+  "source_commit": "dda9622b461cb3a72743944be1ff88bd2673208e",
+  "notes": "Descriptive tables and charts for sales by region and item type. Data: first 100 rows of SalesRecords.xlsx inlined; LIBNAME/PROC IMPORT replaced by that data step; one PROC MEANS block written with typographic quotes is omitted."
+}

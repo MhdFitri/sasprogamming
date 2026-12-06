@@ -1,0 +1,224 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2
+3          /* Stand-in for the LIBNAME and PROC IMPORT of SalesRecords.xlsx:
+4             the first 100 rows of that workbook, keeping the columns the analysis reads. */
+5          libname Project ".";
+NOTE: Library PROJECT assigned path=..
+6
+7          data project.all;
+8          infile datalines dsd dlm='|' truncover;
+9          length Region $40 Item_Type $20;
+10         input Region Item_Type Units_Sold Total_Revenue Total_Profit;
+11         datalines;
+112        ;
+113        run;
+NOTE: DATA PROJECT.ALL
+
+NOTE: Processing inline DATALINES (100 lines)
+
+NOTE: The data set PROJECT.ALL has 100 observations and 5 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+114
+115        data project.sales;
+116        set project.all (obs=500);
+117        keep Region Item_Type Units_Sold Total_Revenue Total_Profit;
+118        run;
+NOTE: DATA PROJECT.SALES
+
+
+NOTE: There were 100 observations read from the data set PROJECT.ALL.
+NOTE: The data set PROJECT.SALES has 100 observations and 5 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+119
+120        proc print data=project.sales;
+121        run;
+NOTE: PROC PRINT data=PROJECT.SALES
+
+
+NOTE: There were 100 observations read from the data set PROJECT.SALES.
+NOTE: PROC PRINT elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+122
+123        title 'Distribution of Regions';
+124        proc freq data=project.sales nlevels;
+125        tables Region;
+126        run;
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+127
+128        title 'Distribution of Item Types';
+129        proc freq data=project.sales nlevels;
+130        tables Item_Type;
+131        run;
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+132
+133        title 'Distribution of Asia Region and Europe Region';
+134        proc freq data=project.sales;
+135        tables Region;
+136        where Region in ('Asia','Europe');
+137        run;
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+138
+139
+140        title 'Total Profit by Regions';
+141        proc means data=project.sales;
+142        var Total_Profit;
+143        class Region;
+144        run;
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+145        title 'Total Number of Units Sold by All Item Types';
+146        proc report data=project.sales;
+147        column Item_Type Units_Sold;
+148        define Item_Type / group;
+149        define Units_Sold / sum;
+150        run;
+NOTE: PROC REPORT data=PROJECT.SALES
+
+
+NOTE: There were 100 observations read from the data set PROJECT.SALES.
+NOTE: PROC REPORT elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+151
+152        title 'Number of Units Sold by All Item Types';
+153        proc means data=project.sales maxdec = 2;
+154        var units_sold;
+155        class item_type;
+156        run;
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+157
+158        title1 'Total profit made by Asia Region and Europe Region';
+159        title2 'For Each Item Type';
+160        proc tabulate data=project.sales;
+161        where region in ('Asia','Europe');
+162        class region item_type;
+163        var total_profit;
+164        table item_type, region*total_profit;
+165        run;
+NOTE: PROC TABULATE
+166
+167
+168        proc format;
+169        value profitfmt
+170        	  low -<500000 = 'Low'
+171        	  500000-<1000000 = 'Moderate'
+172        	  1000000-high = 'High';
+173        run;
+NOTE: PROC FORMAT library=WORK
+
+NOTE: FORMAT profitfmt defined (3 ranges).
+174
+175        title 'The Distribution of Total Profit Levels by Regions';
+176        proc freq data=project.sales;
+177        tables Region*Total_Profit;
+178        format Total_Profit profitfmt.;
+179        run;
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+180
+181
+182
+183        data project.AE;
+184        set project.sales;
+185        keep Region Total_Revenue;
+186        where Region in ('Asia','Europe');
+187        run;
+NOTE: DATA PROJECT.AE
+
+
+NOTE: There were 38 observations read from the data set PROJECT.SALES.
+      WHERE Region in ('Asia', 'Europe');
+NOTE: The data set PROJECT.AE has 38 observations and 2 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+188
+189        proc print data = project.AE;
+190        run;
+NOTE: PROC PRINT data=PROJECT.AE
+
+
+NOTE: There were 38 observations read from the data set PROJECT.AE.
+NOTE: PROC PRINT elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+191
+192        data project.items;
+193        set project.sales;
+194        keep item_type units_sold;
+195        run;
+NOTE: DATA PROJECT.ITEMS
+
+
+NOTE: There were 100 observations read from the data set PROJECT.SALES.
+NOTE: The data set PROJECT.ITEMS has 100 observations and 2 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+196
+197        title h=2 f=broadway 'The Total Number of Units Sold by Each Item Type';
+198        proc gchart data=project.sales;
+199        hbar3d item_type / sumvar=units_sold nostats;
+200        run;
+201
+202        title h=2 f=broadway c=brown 'The Total Number of Sales Made by Each Region';
+203        axis1 stagger label=none;
+204        axis2 label=(a=90 'Height');
+205        proc gchart data=project.sales;
+NOTE: PROC GCHART data=PROJECT.SALES
+
+NOTE: ODS plot written: ./ods_output/gchart_hbar.svg
+206        vbar region /  maxis=axis1 raxis=axis2;
+207        run;
+208
+209
+210        proc gchart data=project.sales;
+NOTE: PROC GCHART data=PROJECT.SALES
+
+NOTE: ODS plot written: ./ods_output/gchart_vbar.svg
+211        hbar3d region / sumvar=total_revenue;
+212        format total_revenue dollar12.;
+213        run;
+214
+215        title h=2 f=broadway 'The Percentage Distribution of Sales between Asia and Europe';
+216        proc gchart data=project.sales;
+NOTE: PROC GCHART data=PROJECT.SALES
+
+NOTE: ODS plot written: ./ods_output/gchart_hbar.svg
+217        pie3d region / type=percent noheading;
+218        where region in ('Asia','Europe');
+219        run;
+220
+221
+222        title h=2 f=broadway 'Total Profit Made by Each Region';
+223        proc gchart data=project.sales;
+NOTE: PROC GCHART data=PROJECT.SALES
+
+NOTE: ODS plot written: ./ods_output/gchart_pie.svg
+224        hbar3d region / sumvar=total_profit nostats;
+225        format total_profit dollar12.;
+226        run;
+227
+228
+229        title h=2 f=broadway c=brown 'The Total Number of Sales Made by Each Region';
+230        axis1 stagger label=none;
+231        axis2 label=(a=90 'Frequency');
+232        proc gchart data=project.sales;
+NOTE: PROC GCHART data=PROJECT.SALES
+
+NOTE: ODS plot written: ./ods_output/gchart_hbar.svg
+233        vbar3d region / patternid=midpoint width=10 maxis=axis1 raxis=axis2;
+234        run;
+NOTE: PROC GCHART data=PROJECT.SALES
+
+NOTE: ODS plot written: ./ods_output/gchart_vbar.svg

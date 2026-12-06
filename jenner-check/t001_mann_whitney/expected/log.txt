@@ -1,0 +1,68 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2
+3          /* Stand-in for the LIBNAME and PROC IMPORT of SalesRecords.xlsx:
+4             the first 100 rows of that workbook, keeping the columns the analysis reads. */
+5          libname Project ".";
+NOTE: Library PROJECT assigned path=..
+6
+7          data project.all;
+8          infile datalines dsd dlm='|' truncover;
+9          length Region $40 Item_Type $20;
+10         input Region Item_Type Units_Sold Total_Revenue Total_Profit;
+11         datalines;
+112        ;
+113        run;
+NOTE: DATA PROJECT.ALL
+
+NOTE: Processing inline DATALINES (100 lines)
+
+NOTE: The data set PROJECT.ALL has 100 observations and 5 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+114
+115        data project.sales;
+116        set project.all (obs=500);
+117        keep Region Item_Type Units_Sold Total_Revenue Total_Profit;
+118        run;
+NOTE: DATA PROJECT.SALES
+
+
+NOTE: There were 100 observations read from the data set PROJECT.ALL.
+NOTE: The data set PROJECT.SALES has 100 observations and 5 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+119
+120        data project.AE;
+121        set project.sales;
+122        keep Region Total_Revenue;
+123        where Region in ('Asia','Europe');
+124        run;
+NOTE: DATA PROJECT.AE
+
+
+NOTE: There were 38 observations read from the data set PROJECT.SALES.
+      WHERE Region in ('Asia', 'Europe');
+NOTE: The data set PROJECT.AE has 38 observations and 2 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+125
+126
+127        proc univariate data=project.AE normal;
+128        var total_revenue;
+129        probplot / normal (mu=est sigma=est);
+130        run;
+NOTE: PROC UNIVARIATE
+NOTE: ODS plot written: ./ods_output/univariate_probplot_total_revenue.svg
+131
+132        title 'Mann-Whitney U Test';
+133        proc npar1way data=project.AE wilcoxon;
+134        class region;
+135        var total_revenue;
+136        exact Wilcoxon;
+137        run;
+NOTE: PROC NPAR1WAY data=PROJECT.AE
+
